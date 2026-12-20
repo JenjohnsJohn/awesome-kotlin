@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Coroutines",
+    "url": "https://github.com/Kotlin/kotlinx.coroutines",
+    "reason": "Use structured jobs for cancellable work with explicit ownership."
+  },
+  {
+    "name": "Serialization",
+    "url": "https://github.com/Kotlin/kotlinx.serialization",
+    "reason": "Keep wire DTOs distinct from screen models."
+  },
+  {
+    "name": "Ktor",
+    "url": "https://ktor.io/docs/client-create-new-application.html",
+    "reason": "Inject an HTTP engine to isolate transport setup."
+  },
+  {
+    "name": "Turbine",
+    "url": "https://github.com/cashapp/turbine",
+    "reason": "Assert emitted flow items, completion and failures in order."
+  },
+  {
+    "name": "Kotest",
+    "url": "https://kotest.io/",
+    "reason": "Generate inputs for property checks on parsers and reducers."
+  }
+]
